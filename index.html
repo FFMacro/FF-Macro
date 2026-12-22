@@ -38,10 +38,12 @@ footer{text-align:center;margin-top:36px;color:#9d8a8c;font-size:14px}
 .tt:hover svg,.tt:focus-visible svg{animation:wiggle .6s ease-in-out infinite;filter:drop-shadow(2px 1px 0 #fe2c55) drop-shadow(-2px -1px 0 #25f4ee)}
 @keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-14deg)}75%{transform:rotate(14deg)}}
 @media (prefers-reduced-motion:reduce){.tt svg{animation:none!important}}
-.visits{display:table;margin:0 auto 22px;padding:12px 32px;border:1px solid var(--line);border-radius:18px;background:rgba(14,6,8,.62)}
-.visits[hidden]{display:none}
-.visits b{display:block;font-size:30px;line-height:1.2;color:#ff4d4d}
-.visits span{letter-spacing:.2em;text-transform:uppercase;font-size:11px}
+.visits{position:relative;display:flex;width:max-content;margin:0 auto 16px;align-items:center;gap:5px;font-size:12px;visibility:hidden;cursor:default}
+.visits.ready{visibility:visible}
+.visits svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2}
+.visits b{font-weight:500;font-variant-numeric:tabular-nums}
+.visits span{position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);white-space:nowrap;padding:2px 10px;border-radius:6px;background:#1a0a0c;border:1px solid var(--line);color:#fff;opacity:0;pointer-events:none;transition:opacity .15s}
+.visits:hover span,.visits:focus span{opacity:1}
 #fx{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 </style></head><body><div class="bg" aria-hidden="true"></div><canvas id="fx" aria-hidden="true"></canvas><div class="wrap">
 <header>
@@ -61,13 +63,17 @@ footer{text-align:center;margin-top:36px;color:#9d8a8c;font-size:14px}
 </ul></section>
 <section class="card"><h2>Verify the file</h2><p>SHA-256</p><code>30d579db3308fa9a0f6fddd23c5367b98429b5a7c377582903ebcc541b4e589a</code></section>
 </main>
-<footer><div class="visits" hidden><b></b><span>visitors</span></div><a class="tt" href="https://www.tiktok.com/@ff.macro.official" target="_blank" rel="noopener" aria-label="TikTok @ff.macro.official" title="TikTok"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07"/></svg></a><p>© 2026 ff.macro.official</p></footer></div>
+<footer><div class="visits" tabindex="0" aria-describedby="visit-tip"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><b id="visit-count"></b><span id="visit-tip" role="tooltip">Site views</span></div><a class="tt" href="https://www.tiktok.com/@ff.macro.official" target="_blank" rel="noopener" aria-label="TikTok @ff.macro.official" title="TikTok"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07"/></svg></a><p>© 2026 ff.macro.official</p></footer></div>
 <script data-goatcounter="https://ffmacro.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
-fetch("https://ffmacro.goatcounter.com/counter/"+encodeURIComponent("/FF-Macro/")+".json")
-.then(r=>{if(!r.ok)throw 0;return r.json()})
-.then(j=>{const v=document.querySelector(".visits");v.querySelector("b").textContent=j.count;v.hidden=false})
-.catch(()=>{});
+// Compteur public GoatCounter : reste invisible si le service ne répond pas
+fetch("https://ffmacro.goatcounter.com/counter/TOTAL.json")
+  .then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})
+  .then(({count})=>{
+    document.getElementById("visit-count").textContent=count;
+    document.querySelector(".visits").classList.add("ready");
+  })
+  .catch(e=>console.warn("Compteur de visites indisponible :",e.message));
 </script>
 <script>
 (()=>{
